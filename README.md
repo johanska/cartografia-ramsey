@@ -99,7 +99,7 @@ La imagen representa pares de objetivos, no una proyección geométrica de los g
 
 No he resuelto un número de Ramsey abierto. Los resultados nuevos de este repositorio se limitan a una enumeración didáctica pequeña con mis criterios explícitos. El resultado $R(3,3)=6$ y la definición de vecindad binaria son herramientas clásicas. No reproduzco las campañas originales de investigación ni incluyo sus procedimientos reservados, tampoco afirmo que el ejemplo reproduzca sus métricas.
 
-He preparado el ejemplo con asistencia de IA, pruebas locales y controles independientes de implementación en los casos seleccionados. No cuenta con una revisión por pares ni con validación científica externa.
+He comprobado el ejemplo mediante pruebas locales y contrastes entre implementaciones en los casos seleccionados. No cuenta con una revisión por pares ni con validación científica externa.
 
 **Contacto:** Johan Bedoya · [secu.quan@gmail.com](mailto:secu.quan@gmail.com)
 
