@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si utilizas este ejemplo, cita su autor, título y versión."
+title: "Cartografía de Ramsey: enumeración exacta y objetivos locales"
+type: software
+authors:
+  - family-names: Bedoya
+    given-names: Johan
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/johanska/cartografia-ramsey"
